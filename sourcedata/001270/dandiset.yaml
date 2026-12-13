@@ -1,0 +1,46 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.8/context.json
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach: []
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique: []
+  numberOfBytes: 3580635556
+  numberOfFiles: 2
+  numberOfSubjects: 2
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured: []
+citation: Park, Pojeong (2024) Dendritic excitations govern back-propagation via a
+  spike-rate accelerometer (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/001270/draft
+contributor:
+- affiliation: []
+  email: pojeong_park@fas.harvard.edu
+  includeInCitation: true
+  name: Park, Pojeong
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2024-12-02T03:15:32.711304+00:00'
+description: 'Voltage imaging data were collected using v-Optopatch construct (CAG::LR-Vontron2-P2A-LR-CheRiff-eYFP;
+  Addgene #203228) in CA1 neurons in brain slices. Genes were delivered via in utero
+  electroporation, and optical imaging was performed using a 1-photon microscope.'
+id: DANDI:001270/draft
+identifier: DANDI:001270
+license:
+- spdx:CC0-1.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001270/versions/draft/assets/
+name: Dendritic excitations govern back-propagation via a spike-rate accelerometer
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.8
+url: https://dandiarchive.org/dandiset/001270/draft
+version: draft
